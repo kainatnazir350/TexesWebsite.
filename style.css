@@ -1,0 +1,1011 @@
+
+      /*.......................... ......home csss...................................... */
+.header{
+    background-color: white;
+}
+.email{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+    color: #424b71;
+}
+.email i{
+    padding:5px ;
+}
+.texes-machine-title h3{
+    color: #424b71;
+}
+.header-section{
+    background-color: #0e194a;
+    width: 100%;
+    padding: 20px 0;
+}
+.Menu ul{
+    color: white;
+    display: flex;
+    list-style: none;
+    justify-content: flex-start;
+    justify-content: space-around;
+    margin: 0;
+    padding-left: 0;
+}
+.Menu ul li a{
+    text-decoration: none;
+    color: white;
+}
+.phone{
+    display: flex;
+    justify-content: flex-end;
+    color: white;
+}
+.phone i{
+    padding-right: 20px;  
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./images/1img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+.content h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 50px;
+    color: white;
+}
+.content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+}
+.button-learn-more a{
+    color: white;
+    background-color: #0e194a;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+}
+.catagory-content{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.catagories{
+    margin-top: -60px;
+}
+.catagory-content h4{
+    padding-top: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+}
+.catagory-content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    padding: 0;
+}
+.about-us{
+    padding: 100px 0;
+}
+
+.machines-images{
+    position: relative;
+    display: flex;
+    gap: 30px;
+}
+.image-machine-first{
+    margin-top: -40px;
+}
+.play-button{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+}
+.about-us-content{
+    padding-left: 20px;
+}
+.about-us-content h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 50px;
+    padding: 10px 0;
+}
+.about-us-content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    padding-bottom: 30px;
+}
+.learn-more-btn a{
+    color: white;
+    background-color: #0e194a;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+}
+.industrial-content{
+    background-image: url(./images/industrial.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 515px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    padding: 0px 250px;
+    padding-bottom: 20px ;
+    color: white;
+    padding-left: 30px;
+    
+}
+.commerical-content{
+    background-image: url(./images/comerical.jpg);
+    height: 515px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    padding: 0px 250px;
+    padding-bottom: 20px ;
+    color: white; 
+} 
+.commercial-content h2{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-size: 30px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: flex-end;
+}
+.-commercial-content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    display: flex;
+    text-align: right;
+}
+.industrial .col-lg-6{
+    padding-left: 0;
+    padding-right: 0;
+}
+.industrial {
+    padding: 50px 0px;
+}
+.Service h2{
+    color: #0e194a;
+    font-size: 73px;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+.Service p{
+    color: black;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+.service-img{
+    display: flex;
+}
+.service-img img{
+    height: 311px;
+    width: 100%; 
+}
+.Service-first{
+    background-color: #0e194a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+.Service-first a{
+    color: white;
+}
+.Service-first img{
+    background-color: white;
+    color: #0e194a;
+    height: 74px;
+    width: 90px;
+    padding: 20px;
+    margin-top: -130px;
+}
+.service-img-second{
+    display: flex;
+   padding-top: 30px;
+}
+
+.service-img-second img{
+    height: 311px;
+    width: 100%;
+  
+}
+.Service-second{
+    background-color: #0e194a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.Service-second a{
+    color: white;
+}
+.Service-second img{
+   background-color: white;
+    color: #0e194a;
+    height: 74px;
+    width: 90px;
+    padding: 20px;
+    margin-top: -130px;
+}
+.Service-section{
+    padding-bottom: 50px;
+}
+.product-section{
+    background-image: url(./images/products.jpg);
+    width:100%;
+    height: 394px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px 0px;
+}
+.product-content h2{
+    color:white;
+    font-size: 73px;
+    font-family:"Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+        
+}
+.product-content p{
+    color:white;
+    font-size: 16px;
+    font-family:"Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+.product-images{
+    margin-top: -150px;
+    padding-bottom: 100px;
+}
+.product-images img{
+    width:100%;
+    height:auto;
+}
+.star-content{
+   width:100%;
+   background-color: white;
+   padding: 15px;
+   border-radius: 0 0 15px 15px;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+.stars {
+  color: gold;
+  font-size: 28px;
+}
+.star-content h2{
+    font-size: 24px;
+    color: #0e194a;
+    padding: 0%;
+}
+.contactUs-page hr{
+    color: white;
+}
+.client-views{
+    background-color: white;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    height: 529px;
+    gap: 0;
+    padding-left: 50px;
+    padding-top: 30px
+}
+.contact-info{
+    background-color: #0e194a;
+    height: 600px;
+    padding: 50px 50px;
+}
+.contact-info a{
+    text-decoration: none;
+    color: white;
+}
+.contactUs-page{
+    padding: 100px 0;
+}
+.client-views h4{
+    font-size: 24px;
+    font-family: "Open Sans", sans-serif;
+}
+.client-views h2{
+    font-size: 48px;
+    font-family: "Open Sans", sans-serif;
+}
+.client-views hr{
+    width: 15%;
+    border: 2px solid #7f7f7f;
+}
+.client-views p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 30px;
+}
+.profile-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 15px 15px 0;
+}
+.profile-info-group {
+    display: flex;
+    align-items: center;
+}
+
+.profile-picture-container {
+    margin-right: 15px;
+}
+.text-info {
+    text-align: left;
+}
+.text-info h3 {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    color: #0e194a;
+}
+
+.text-info p {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #0e194a;
+
+}
+.contact-info h2{
+    font-size: 58.58px;
+    font-family: "Poppins", sans-serif;
+
+}
+.contact-info p{
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    padding: 10px 0;
+
+}
+.contact-info .phoneInfo{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 0;
+}
+.contact-info .phoneInfo span{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+.contact-info .phoneInfo i{
+   font-size: 50px;
+   display: flex;
+   align-items: center;
+   margin-right: 30px;
+}
+.emailInfo{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 0;
+
+}
+.contact-info .emailInfo span{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+.contact-info .emailInfo i{
+   font-size: 50px;
+   display: flex;
+   align-items: center;
+   margin-right: 30px;
+}
+.locationInfo{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 0;
+
+}
+.contact-info .locationInfo span{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+}
+.contact-info .locationInfo i{
+   font-size: 40px;
+   display: flex;
+   align-items: center;
+   margin-right: 30px;
+}
+
+.footer{
+    padding-top: 50px;
+}
+.footer-bottom{
+    background-color: #0e194a;
+    color: white;
+    padding: 10px 0;
+    margin-top: 50px;
+}
+.footer-icons{
+    display: flex;
+    justify-content: flex-end;
+}
+.footer-icons i{
+    margin-left: 40px;
+}
+.footer-contact i{
+    margin: 10px 20px 10px 0;
+}
+.footer-about h5{
+    color: #0e194a;
+    font-family: "Poppins", sans-serif;
+    font-size: 31px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    margin: 0;
+}
+.footer-services h5{
+    color: #0e194a;
+    font-family: "Poppins", sans-serif;
+    font-size: 23.73px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    margin: 0;
+}
+.footer-other-links h5{
+    color: #0e194a;
+    font-family: "Poppins", sans-serif;
+    font-size: 23.73px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    margin: 0;
+}
+.footer-contact h5{
+    color: #0e194a;
+    font-family: "Poppins", sans-serif;
+    font-size: 23.73px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    margin: 0;
+}
+.footer-other-links ul{
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 35px;
+    padding: 0;
+    margin: 0;
+}
+.footer-services ul{
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 35px;
+    padding: 0;
+    margin: 0;
+}
+.footer-contact span{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 50px;
+}
+.footer-about p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+hr{
+    color: #0e194a;
+    opacity: 1.25;
+}
+  /* ..............product........................ */
+.Service h2{
+    color: #0e194a;
+    font-size: 73px;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+.Service p{
+    color: black;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+.service-img{
+    display: flex;
+    padding-top: 20px;
+}
+.service-img img{
+    height: 311px;
+    width: 100%; 
+}
+.Service-first{
+    background-color: #0e194a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+.Service-first a{
+    color: white;
+}
+.Service-first img{
+    margin-top: -130px;
+    height: 121px;
+    width: 131px;
+
+}
+.service-img-second{
+    display: flex;
+   padding-top: 30px;
+}
+
+.service-img-second img{
+    height: 311px;
+    width: 100%;
+  
+}
+.Service-second{
+    background-color: #0e194a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.Service-second a{
+    color: white;
+}
+.Service-second img{
+    margin-top: -130px;
+    height: 121px;
+    width: 131px;
+}
+.Service-section{
+    padding-bottom: 50px;
+}
+                /* ............product-detail................... */
+
+.stars-product-detail  {
+  color: gold;
+  font-size: 75px;
+}
+.product-detail-content span{
+    font-size: 48.86px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.product-detail-content h4{
+    font-size: 58.63px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #0e194a;
+    font-weight: bolder;
+    padding: 10px 0;
+}
+.product-detail-content p{
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    line-height: 35px;
+}
+.Quantity {  
+    gap: 5px;
+}
+.Quantity input {
+    width: 40px;
+    text-align: center;    
+}
+.order-btn{
+    width: 40%;
+    padding: 10px 10px; 
+    border-radius: 50px;
+    background-color: #0e194a;
+    display: flex; 
+    justify-content: center;
+    gap: 20px; 
+}
+.order-btn i{
+    font-size: 20px;
+    color: white;
+    padding-bottom: 0;
+}
+.order-btn a{
+    text-decoration: none;
+    color: white;
+}
+.order-btn{
+    margin: 20px;
+    margin-left: 2px;
+}
+.offers p{
+    font-size: 14px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    color: #3f3f3f;
+}
+.product-detail-icons img{
+    margin: 0 5px; 
+}
+.product-detail-icons{
+    padding: 10px 0;
+}
+.product-details-image img{
+    width: 100%;
+}
+.product-detail-section{
+    padding: 50px 0;
+}
+.nav-tabs {
+    border-bottom: 1px solid #e0e0e0; 
+    margin-bottom: 25px; 
+    display: flex; 
+    gap: 20px; 
+    flex-wrap: nowrap; 
+    overflow-x: auto; 
+    -webkit-overflow-scrolling: touch; 
+    padding-bottom: 1px; 
+}
+.nav-tabs .nav-link {
+    border: none; 
+    border-radius: 0; 
+    padding: 10px 0; 
+    font-size: 1rem;
+    font-weight: 400;
+    color: #666; 
+    position: relative; 
+    background-color: transparent; 
+    transition: color 0.3s ease; 
+    white-space: nowrap; 
+    text-align: center; 
+}
+ .nav-tabs .nav-link:hover:not(.active) {
+    color: #333; 
+    border-color: transparent; 
+}
+.nav-tabs .nav-link.active {
+    color: #000; 
+    font-weight: 600; 
+    background-color: transparent; 
+    border-color: transparent; 
+}
+.nav-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%; 
+    height: 2px; 
+    background-color: #000; 
+}
+
+/* .....................service........................ */
+
+                /* ...................service-detail-------------------- */
+.section-details{
+    padding: 100px 0;
+}
+.section-image img{
+    width: 578px;
+    height: 522px;
+}
+.section-content h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 58.63px;
+    color: #0e194a;
+    display: flex;
+    justify-content: center;
+}
+.section-content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    line-height: 34px;
+    display: flex;
+    justify-content: center;
+}
+.section-paragraph p{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    line-height: 34px;
+    display: flex;
+    justify-content: center;
+
+}
+/* .........................cart................... */
+.product-content{
+    color: white;
+    text-align: center;
+}
+.product-content h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 73px;
+    display: flex;
+    justify-content: center;
+    text-transform: uppercase;
+    padding-top: 50px;
+}
+.product-content p{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.product-detail-content img{
+    height: 275px;
+    width: 100%;
+}
+.product-detail{
+    padding: 10px;
+}
+.product-detail-content h4{
+    padding: 10px 0 10px 20px;
+    color: #0e194a;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    margin: 0;
+}
+.product-detail-content span{
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.star-icon{
+    padding: 20px 0 0 20px;
+}
+.star-icon i{
+    color: #fcc91a;
+}
+.section-container{
+    margin: 80px 0;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.cart-info img{
+    width: 88px;
+    height: 97px;
+    margin-right: 10px;
+}
+th{
+    align-items: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 36px;
+    color: #0e194a;
+    border-bottom: 1px solid black;
+}
+td{
+    align-items: left;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    border-bottom: 1px solid black;
+    padding: 20px 0;
+
+}
+td input{
+    width: 50px;
+    height: 30px;
+    padding: 5px;
+}
+.cart-btn{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+.cart-btn a{
+    text-decoration: none;
+}
+.continue-shipping a{
+    padding: 10px 20px;
+    color: #e0e0e0;
+    background-color: #0e194a;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+.update-cart a{
+    color: #0e194a;
+}
+.update-cart{
+    background-color: white;
+    border: 1px solid black;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    padding: 10px 20px;
+
+}
+.checkout-update{
+    display: flex;
+    justify-content: space-around;
+} 
+.checkout-btn a{
+color: #0e194a;
+}
+.checkout-btn{
+background-color: white;
+border: 1px solid black;
+font-size: 18px;
+font-family: "Poppins", sans-serif;
+font-weight: 600;
+padding: 10px 20px;
+margin-right: 20px;
+}
+ .quantity-static-selector {
+flex: 0.5;
+display: flex;
+justify-content: center;
+align-items: center;
+width: 190px; 
+height: 46px; 
+background-color: #0e194a; 
+color: #ffffff; 
+}
+
+.quantity-static-selector .button-placeholder {
+width: 40px;
+text-align: center;
+font-size: 1.25rem; 
+cursor: default;
+user-select: none; 
+background-color: #0e194a; 
+color: #ffffff;
+}
+
+.quantity-static-selector .quantity-display {
+width: 40px;
+text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 24px;
+font-weight: 600;
+background-color: #0e194a; 
+color: #ffffff; 
+}
+            /* ...................checkout........................... */
+.building-foam{
+    background-color: #0e194a;
+    height: 630px;
+    width: 100%;
+    padding: 30px 50px;
+}
+.building-foam h2{
+   font-size: 22.82px;
+   color: white;
+   padding-bottom: 20px;
+}
+.building{
+    padding: 40px 0;
+    
+}
+.form-control{
+    padding: 10px 40px;
+    border-radius: 0;
+    line-height: 20px;
+    font-size: 13.69px;
+}
+.Your-order{
+    height: 690px;
+    width: 495px;
+    padding: 20px 50px;
+    border: 1px solid;
+}
+.place-btn{
+    padding-top: 15px;
+}
+.place-btn a{
+    color: white;
+    background-color: #0e194a;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+}
+         /* ....................contact us......................... */
+.contact-form{
+    background-color: white;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    height: 477px;
+    width: 530px;
+    gap: 0;
+    padding: 30px 30px;
+}
+.contactUs-page{
+    padding: 100px 0;
+}
+.contact-form button{
+    color: white;
+    background-color: #0e194a;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 20px 0;
+    border-radius: 30px;
+}
+.contact-form h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30.61px;
+    color: #0e194a;
+    padding-bottom: 10px;
+}
+.contact-form .form-group{
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+}
+.contact-form .form-control{
+    width: 100%;
+    padding: 15px 15px;
+}
+.contact-form .col input{
+    width: 95%;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+.contact-form .col{
+    padding-right: 0;
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+}
+.contact-form .form-group input{
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    border: none;
+
+}
+.form-group textarea{
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+.phoneInfo h5{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-top: 10px;
+}
+.phoneInfo span{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+.phoneInfo img{
+    height: 80px;
+    width: 96px;
+    object-fit: contain;
+}
+.emailInfo img{
+    height: 80px;
+    width: 96px;
+    object-fit: contain;
+}
+.emailInfo h5{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+
+}
+.emailInfo span{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+.locationInfo img{
+    height: 80px;
+    width: 96px;
+    object-fit: contain;
+}
+.locationInfo h5{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    padding-top: 10px;
+}
+.locationInfo span{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+.contactIcons{
+    padding-top: 100px;
+}
+
+
+
+
+               
